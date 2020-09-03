@@ -6,4 +6,3 @@
 * [Simulations with PyEcoLib](https://github.com/SystemsBiologyUniandes/PyEcoLib/wiki/Simulations-with-PyEcoLib)
 
 # Examples
-## Basic Examples
