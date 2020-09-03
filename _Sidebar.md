@@ -1,5 +1,5 @@
 # Information
 * [About PyEcoLib](https://github.com/SystemsBiologyUniandes/PyEcoLib/wiki/About-PyEcoLib)
 
-# Download PyEcoLib
+# Using PyEcoLib
 * [Download PyEcoLib](https://github.com/SystemsBiologyUniandes/PyEcoLib/wiki/Download-PyEcoLib)
