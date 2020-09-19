@@ -6,7 +6,7 @@ To call the libraries from your scripts is like this:
 
 The next step is call the object Simulator, Simulator is the main object in the library. This object has most of the function that can be used to study cell size dynamics.:
 
-`simulator = Simulator(ncells, gr, sb, steps, CV2div = 0, CV2gr = 0, lamb=1, V0array=None)`
+`Simulation = Simulator(ncells, gr, sb, steps, CV2div = 0, CV2gr = 0, lamb=1, V0array=None)`
 
 The params that receive are:
 
@@ -25,39 +25,9 @@ The params that receive are:
 
 ### Implemented functions:
 
-Basic functions:
 
-* ### Initialize cells
-```
-Simulation.initialize_cells(V0array)
-```
-This function initialize cells. If V0array is not given, all cells start with size sb. the length of V0array must be equal to the number of cells in the simulator.
 
-* ### Simulate cells
-```
-Simulation.simulate(tmax)
-```
-After initialize cells, simulation is performed during a time interval with duration tmax>0.
 
-* ### Obtain the time to the next division step
-```
-Simulation.get_next_t(n)
-```
-Returns the time to the next division step for the cell with index n.
-
-* ### Obtain the growth rate of any cell
-```
-Simulation.get_gr(n)
-```
-Returns the growth rate of the cell with index n.
-
-* ### Estimate how any cell will get split
-```
-Simulation.get_dp(n)
-```
-Returns the division parameter (the inverse between the size at division and the size of the new cell) for the cell with index n (0.5 by default).
-
-Advanced functions:
 
 * ### Obtaining the size dynamics for all the cells in the simulation.
 
@@ -113,3 +83,37 @@ Added,cv2=Simulation.SdStat(sb)
 ```
 Returns an array consisting on the mean added size at division ("Added") and the squared coefficient of variation of this added size ("cv2"). 
 
+
+The following functions can be useful when you are simulating gene expression:
+
+* ### Initialize cells
+```
+Simulation.initialize_cells(V0array)
+```
+This function initialize cells. However, you have to define the object "Simulation" before. If V0array is not given, all cells start with size sb (Defined with Simulator). The length of V0array must be equal to the number of cells in the simulator.
+
+* ### Simulate cells
+```
+Simulation.simulate(tmax)
+```
+After initialize cells, simulation is performed during a time interval with duration tmax>0.
+
+* ### Obtain the time to the next division step
+```
+Simulation.get_next_t(n)
+```
+Returns the time to the next division step for the cell with index n.
+
+* ### Obtain the growth rate of any cell
+```
+Simulation.get_gr(n)
+```
+Returns the growth rate of the cell with index n.
+
+* ### Estimate how any cell will get split
+```
+Simulation.get_dp(n)
+```
+Returns the division parameter (the inverse between the size at division and the size of the new cell) for the cell with index n (0.5 by default).
+
+Advanced functions:
