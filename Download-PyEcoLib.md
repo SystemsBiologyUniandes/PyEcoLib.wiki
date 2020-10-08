@@ -13,7 +13,7 @@ You have two options to download the simulator:
 If you experience issues with the current version, try to install al older version of the library:
 
 ```
-pip install PyEcoLib==1.0.1
+pip install PyEcoLib==1.0.11
 
 ```
 
